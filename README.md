@@ -20,7 +20,7 @@ Deux associés, zéro intermédiaire.
 | | Qui | Rôle |
 |---|---|---|
 | 🎨 | **[Jordan](https://github.com/JORLAL)** | Front-end et design : l’interface et le visuel des sites et des applications. |
-| ☁️ | **Valentin** | Infrastructure et hébergement : serveurs, réseau, sauvegardes et sécurité. |
+| ☁️ | **[Valentin](https://github.com/Ouibel-valentin)** | Infrastructure et hébergement : serveurs, réseau, sauvegardes et sécurité. |
 
 ## 🧭 Ce que nous faisons
 
