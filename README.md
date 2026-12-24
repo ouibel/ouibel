@@ -19,8 +19,8 @@ Deux associés, zéro intermédiaire.
 
 | | Qui | Rôle |
 |---|---|---|
-| 💻 | **[Jordan](https://github.com/JORLAL)** | Web et logiciels : sites, applications métier et hébergement. |
-| 🔌 | **Valentin** | Informatique et réseau : postes de travail, réseaux, Wi-Fi et dépannage. |
+| 🎨 | **[Jordan](https://github.com/JORLAL)** | Front-end et design : l’interface et le visuel des sites et des applications. |
+| ☁️ | **Valentin** | Infrastructure et hébergement : serveurs, réseau, sauvegardes et sécurité. |
 
 ## 🧭 Ce que nous faisons
 
