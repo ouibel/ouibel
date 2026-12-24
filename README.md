@@ -79,4 +79,4 @@ Un site, une application, une caisse, un réseau à remettre en ordre ? Réponse
 
 👉 **[Demander un devis gratuit sur ouibel.com](https://ouibel.com/contact/)**
 
-<p align="center"><sub>Sites web · applications sur mesure · hébergement · informatique — <a href="https://ouibel.com">Ouibel</a>, Sambreville, Belgique</sub></p>
+<p align="center"><sub>Sites web · applications sur mesure · hébergement · informatique — <a href="https://ouibel.com">Ouibel</a>, Belgique</sub></p>
