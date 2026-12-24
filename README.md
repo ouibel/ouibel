@@ -15,7 +15,7 @@ Notre mission : **donner aux PME belges les outils des grandes entreprises, sans
 
 ## 👥 L’équipe
 
-Deux associés, zéro intermédiaire.
+Deux cofondateurs, zéro intermédiaire.
 
 | | Qui | Rôle |
 |---|---|---|
